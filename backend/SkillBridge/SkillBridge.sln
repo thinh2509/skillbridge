@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SkillBridge.Api", "SkillBridge.Api\SkillBridge.Api.csproj", "{106EB5DF-0510-414A-9B17-50A2CE70988C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{106EB5DF-0510-414A-9B17-50A2CE70988C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{106EB5DF-0510-414A-9B17-50A2CE70988C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{106EB5DF-0510-414A-9B17-50A2CE70988C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{106EB5DF-0510-414A-9B17-50A2CE70988C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AD45012F-3765-45A9-A9A0-7DC4A4594ACF}
+	EndGlobalSection
+EndGlobal
